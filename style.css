@@ -124,7 +124,7 @@ body {
 .left-cont h1 {
   color: #340529;
   font-weight: 900;
-  font-size: 45px;
+  font-size: 52px;
   line-height: 1.2;
   margin-bottom: 12px;
 }
@@ -135,8 +135,8 @@ body {
     #f2c71a,
     #ceff54,
     #f7df1e,
-    #66a9e8,
-    #5dc4f8
+    #4faaff,
+    #0289cd
   );
 
   -webkit-background-clip: text;
