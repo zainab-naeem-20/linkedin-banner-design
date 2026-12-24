@@ -1,8 +1,9 @@
+
 * {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 body {
@@ -14,15 +15,15 @@ body {
     height: 396px;
     overflow: hidden;
     display: flex;
+
     background: linear-gradient(
-        100deg,
-        #351333,
-        #c28cbd,
-        #eacde5
+        90deg,
+        #351936 0%,
+        #78436F 30%,
+        #C28CBD 70%,
+        #f4aceb 100%
     );
 }
-
-/* IMAGE SECTION */
 
 .right-cont {
     width: 38%;
@@ -37,24 +38,26 @@ body {
 .right-cont img {
     width: 100%;
     height: 100%;
-    padding-left: 20px;
+    padding-left: 230px;
     object-fit: contain;
     object-position: bottom center;
 }
 
 .right-cont p {
     position: absolute;
-    top: 25px;
-    left: 50%;
+    top: 20px;
+    left: 31%;
     transform: translateX(-50%);
     z-index: 2;
-    color: #492447;
-    font-size: 22px;
-    font-weight: 700;
+    background: rgba(186, 141, 186, 0.8);
+    border: 3px solid rgb(41, 6, 49);
+    border-radius: 30px 7px;
+    padding: 8px 14px;
+    color: #340529;
+    font-size: 24px;
+    font-weight: 900;
     white-space: nowrap;
 }
-
-/* CONTENT SECTION */
 
 .left-cont {
     width: 62%;
@@ -69,7 +72,7 @@ body {
 
 .left-cont p {
     color: #340529;
-    font-size: 24px;
+    font-size: 25px;
     font-weight: 900;
     margin-bottom: 8px;
 }
@@ -77,15 +80,31 @@ body {
 .left-cont h1 {
     color: #340529;
     font-weight: 900;
-    font-size: 40px;
+    font-size: 45px;
     line-height: 1.2;
     margin-bottom: 12px;
 }
 
+.left-cont h1 span {
+    background: linear-gradient(
+        120deg,
+        #f2c71a,
+        #ceff54,
+        #F7DF1E,
+        #66A9E8,
+        #5dc4f8
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 .left-cont h2 {
-    color: #340529;
+    color: #000000;
+    letter-spacing: 1px;
     font-weight: 800;
-    font-size: 21px;
+    font-size: 25px;
     margin-bottom: 20px;
 }
 
@@ -96,12 +115,54 @@ body {
 }
 
 .tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
     color: #fff;
-    background: rgba(65, 12, 64, 0.565);
-    border: 3px solid rgb(41, 6, 49);
-    border-radius: 20px;
+    background: rgba(53, 25, 54, 0.9);
+    border: 2px solid rgba(241, 226, 14, 0.9);
+    border-radius: 25px;
     padding: 8px 14px;
-    font-size: 15px;
-    font-weight: 600;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
 }
 
+.tags span i {
+    font-size: 19px;
+}
+
+.html i {
+    color: #E44D26;
+}
+
+.css i {
+    color: #379AD6;
+}
+
+.javascript i {
+    color: #F7DF1E;
+}
+
+.cpp i {
+    color: #66A9E8;
+}
+
+.sql i {
+    color: #80C5E8;
+}
+
+.git i {
+    color: #F05032;
+}
+
+.github i {
+    color: #FFFFFF;
+}
+
+.tags span:hover {
+    transform: translateY(-4px);
+    background: rgba(53, 25, 54, 0.9);
+    border-color: #F5C8EB;
+    box-shadow: 0 5px 15px rgba(53, 25, 54, 0.2);
+}
