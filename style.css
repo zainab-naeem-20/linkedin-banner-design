@@ -14,7 +14,6 @@ body {
     height: 396px;
     overflow: hidden;
     display: flex;
-    margin: 10px;
     background: linear-gradient(
         100deg,
         #351333,
@@ -62,6 +61,7 @@ body {
     height: 100%;
     padding: 35px 45px;
     display: flex;
+    gap: 15px;
     flex-direction: column;
     justify-content: center;
     min-width: 0;
@@ -69,7 +69,7 @@ body {
 
 .left-cont p {
     color: #340529;
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 900;
     margin-bottom: 8px;
 }
@@ -77,14 +77,15 @@ body {
 .left-cont h1 {
     color: #340529;
     font-weight: 900;
-    font-size: 38px;
+    font-size: 40px;
     line-height: 1.2;
     margin-bottom: 12px;
 }
 
 .left-cont h2 {
-    color: #f6d8ef;
-    font-size: 19px;
+    color: #340529;
+    font-weight: 800;
+    font-size: 21px;
     margin-bottom: 20px;
 }
 
@@ -96,10 +97,11 @@ body {
 
 .tags span {
     color: #fff;
-    background: rgba(255,255,255,0.15);
-    border: 1px solid rgba(255,255,255,0.4);
+    background: rgba(65, 12, 64, 0.565);
+    border: 3px solid rgb(41, 6, 49);
     border-radius: 20px;
     padding: 8px 14px;
-    font-size: 12px;
+    font-size: 15px;
     font-weight: 600;
 }
+
